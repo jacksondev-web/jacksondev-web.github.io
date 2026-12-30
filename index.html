@@ -99,3 +99,19 @@ footer{text-align:center;padding:28px;color:#9d8bc9;border-top:1px solid rgba(16
 <footer>© 2026 Jackson Gabriel · JG.dev · Feito com 💜 e muito código<br>👨‍💻 Desenvolvedor Web · 🏢 PrimeWeb · 📸 @primewebio</footer>
 </body>
 </html>
+<style>
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 18px rgba(168,85,247,.35)}50%{box-shadow:0 0 38px rgba(232,121,249,.75)}}
+@keyframes gradMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+section{animation:fadeUp .9s ease both}
+.hero .badge{animation:pulseGlow 2.6s ease-in-out infinite}
+.avatar{animation:floaty 4.5s ease-in-out infinite}
+h1 span{background-size:220% auto;animation:gradMove 5s ease infinite}
+.card,.skill,.contato{backdrop-filter:blur(12px);background:linear-gradient(160deg,rgba(88,28,135,.38),rgba(18,10,43,.72))}
+.card{position:relative;overflow:hidden}
+.card::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(240,171,252,.18) 50%,transparent 70%);transform:translateX(-120%);transition:.7s;pointer-events:none}
+.card:hover::after{transform:translateX(120%)}
+.bar i{transition:width 1.2s ease}
+.btn1:hover{box-shadow:0 0 42px rgba(232,121,249,.85)}
+</style>
